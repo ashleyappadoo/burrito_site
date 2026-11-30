@@ -1251,7 +1251,7 @@ export default function SenseiBurritoSite() {
 
         <div className="sb-menu__image-wrapper">
           <img
-            src="/menu-sensei1.jpg"
+            src="/menu-sensei.jpg"
             alt="Menu Sensei Burrito"
             className="sb-menu__image"
             loading="lazy"
